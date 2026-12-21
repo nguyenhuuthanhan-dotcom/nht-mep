@@ -1,7 +1,7 @@
 {
- "ver": 2,
+ "ver": 3,
  "ngay": "21/12/2026",
- "ghiChu": "Bản 2: đối chiếu cổng TCVN (tieuchuan.vsqi.gov.vn) ngày 21/12/2026. Mục \"Chưa kiểm tra\" là văn bản chưa đối chiếu được.",
+ "ghiChu": "Bản 3: thêm IEC phần điện (IEC webstore, ANSI webstore) và văn bản thay thế; đối chiếu ngày 21/12/2026. Mục \"Chưa kiểm tra\" là văn bản chưa đối chiếu được.",
  "items": [
   {
    "so": "Luật Xây dựng 135/2025/QH15",
@@ -495,7 +495,7 @@
    "thayBoi": [
     "IEC 61869-2"
    ],
-   "ghiChu": "IEC webstore ghi \"Replaced\"."
+   "ghiChu": "IEC webstore: thay bởi IEC 61869-2:2012 (ngày hủy 18/09/2012)."
   },
   {
    "so": "IEC 62271-200:2003",
@@ -507,7 +507,10 @@
    "tinhTrang": "thay_the",
    "kiem": "21/12/2026",
    "nguon": "https://webstore.iec.ch/publication/20406",
-   "ghiChu": "IEC webstore ghi \"Withdrawn\" – dùng ấn bản hiện hành của IEC 62271-200."
+   "ghiChu": "IEC webstore ghi \"Withdrawn\".",
+   "thayBoi": [
+    "IEC 62271-200:2021"
+   ]
   },
   {
    "so": "IEC 62271-1:2007",
@@ -632,12 +635,16 @@
   {
    "so": "TCVN 9358:2012",
    "loai": "TCVN",
-   "ten": "",
+   "ten": "Lắp đặt hệ thống nối đất thiết bị cho các công trình công nghiệp – Yêu cầu chung",
    "he": [
     "Điện"
    ],
    "tinhTrang": "chua_kiem",
-   "ghiChu": "Được viện dẫn trong ITP DIEN, CH."
+   "ghiChu": "Chuyển đổi từ TCXDVN 319:2004. Cổng TCVN lỗi khi tra; chưa xác nhận tình trạng.",
+   "nguon": "https://thuvienphapluat.vn/TCVN/Xay-dung/TCVN-9358-2012-Lap-dat-he-thong-noi-dat-thiet-bi-cho-cong-trinh-cong-nghiep-907336.aspx",
+   "thayCho": [
+    "TCXDVN 319:2004"
+   ]
   },
   {
    "so": "TCVN 10251:2013",
@@ -1153,6 +1160,179 @@
    "kiem": "21/12/2026",
    "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4519:1988",
    "ghiChu": "Theo mục \"thay thế cho\" của TCVN 4519:1988 trên cổng TCVN."
+  },
+  {
+   "so": "IEC 60298",
+   "loai": "IEC",
+   "ten": "A.C. metal-enclosed switchgear and controlgear for rated voltages above 1 kV and up to and including 52 kV",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "nguon": "https://webstore.iec.ch/en/publication/14624",
+   "kiem": "21/12/2026",
+   "thayBoi": [
+    "IEC 62271-200"
+   ],
+   "ghiChu": "IEC webstore: thay bởi IEC 62271-200:2003 (ngày hủy 06/11/2003); bản hiện hành IEC 62271-200:2021."
+  },
+  {
+   "so": "IEC 60044-2",
+   "loai": "IEC",
+   "ten": "Instrument transformers – Part 2: Inductive voltage transformers",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "nguon": "https://webstore.iec.ch/en/publication/12393",
+   "kiem": "21/12/2026",
+   "thayBoi": [
+    "IEC 61869-3"
+   ],
+   "ghiChu": "IEC webstore: thay bởi IEC 61869-3:2011."
+  },
+  {
+   "so": "IEC 60265-1",
+   "loai": "IEC",
+   "ten": "High-voltage switches – Part 1: Switches for rated voltages above 1 kV and less than 52 kV",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "nguon": "https://webstore.iec.ch/en/publication/14366",
+   "kiem": "21/12/2026",
+   "thayBoi": [
+    "IEC 62271-103"
+   ],
+   "ghiChu": "IEC webstore: thay bởi IEC 62271-103:2011 (ngày hủy 16/06/2011)."
+  },
+  {
+   "so": "IEC 60185",
+   "loai": "IEC",
+   "ten": "Current transformers",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "chua_kiem",
+   "nguon": "https://webstore.iec.ch/publication/13792",
+   "ghiChu": "Ấn bản 1966 đã hủy (15/06/1987); ấn bản 1987 chưa đối chiếu. Dòng biến dòng hiện hành là IEC 61869-2."
+  },
+  {
+   "so": "IEC 62271-200:2021",
+   "loai": "IEC",
+   "ten": "High-voltage switchgear and controlgear – Part 200: AC metal-enclosed switchgear and controlgear for rated voltages above 1 kV and up to and including 52 kV",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.iec.ch/publication/63466",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "IEC 61439-1:2020",
+   "loai": "IEC",
+   "ten": "Low-voltage switchgear and controlgear assemblies – Part 1: General rules",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.ansi.org/standards/iec/iec61439ed2020",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "IEC 61439-6:2012",
+   "loai": "IEC",
+   "ten": "Low-voltage switchgear and controlgear assemblies – Part 6: Busbar trunking systems (busways)",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.ansi.org/standards/iec/iec61439ed2012-1397098",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "IEC 60947-2:2024",
+   "loai": "IEC",
+   "ten": "Low-voltage switchgear and controlgear – Part 2: Circuit-breakers",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.ansi.org/standards/iec/iec60947ed2024-2546341",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "IEC 60898-1:2015",
+   "loai": "IEC",
+   "ten": "Electrical accessories – Circuit-breakers for overcurrent protection for household and similar installations – Part 1 (kèm AMD1:2019)",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.ansi.org/standards/iec/iec60898ed2015",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "IEC 60502-1:2021",
+   "loai": "IEC",
+   "ten": "Power cables with extruded insulation and their accessories for rated voltages from 1 kV up to 30 kV – Part 1: Cables for 1 kV and 3 kV",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.ansi.org/standards/iec/iec60502eden2021",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "IEC 60669-1:2017",
+   "loai": "IEC",
+   "ten": "Switches for household and similar fixed electrical installations – Part 1: General requirements",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.iec.ch/publication/31935",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "IEC 60227-1:2024",
+   "loai": "IEC",
+   "ten": "Polyvinyl chloride insulated cables of rated voltages up to and including 450/750 V – Part 1: General requirements",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "nguon": "https://webstore.iec.ch/publication/71989",
+   "kiem": "21/12/2026"
+  },
+  {
+   "so": "TCVN 9206:2012",
+   "loai": "TCVN",
+   "ten": "Đặt thiết bị điện trong nhà ở và công trình công cộng – Tiêu chuẩn thiết kế",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "chua_kiem",
+   "nguon": "https://thuvienphapluat.vn/TCVN/Dien-dien-tu/TCVN-9206-2012-dat-thiet-bi-dien-trong-nha-o-va-cong-trinh-cong-cong-907331.aspx",
+   "thayCho": [
+    "TCXD 27:1991"
+   ],
+   "ghiChu": "Cổng TCVN lỗi khi tra; chưa xác nhận tình trạng."
+  },
+  {
+   "so": "TCXD 27:1991",
+   "loai": "TCXD",
+   "ten": "Đặt thiết bị điện trong nhà ở và công trình công cộng – Tiêu chuẩn thiết kế",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "nguon": "https://thuvienphapluat.vn/TCVN/Dien-dien-tu/TCVN-9206-2012-dat-thiet-bi-dien-trong-nha-o-va-cong-trinh-cong-cong-907331.aspx",
+   "kiem": "21/12/2026",
+   "thayBoi": [
+    "TCVN 9206:2012"
+   ],
+   "ghiChu": "Theo lời nói đầu TCVN 9206:2012."
   }
  ]
 }
