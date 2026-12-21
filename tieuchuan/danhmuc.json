@@ -1,7 +1,7 @@
 {
- "ver": 1,
+ "ver": 2,
  "ngay": "21/12/2026",
- "ghiChu": "Bản đầu. Mục \"Chưa kiểm tra\" là văn bản đã gặp trong hồ sơ X30, chưa đối chiếu tình trạng với nguồn chính thức.",
+ "ghiChu": "Bản 2: đối chiếu cổng TCVN (tieuchuan.vsqi.gov.vn) ngày 21/12/2026. Mục \"Chưa kiểm tra\" là văn bản chưa đối chiếu được.",
  "items": [
   {
    "so": "Luật Xây dựng 135/2025/QH15",
@@ -542,8 +542,13 @@
    "he": [
     "CTN"
    ],
-   "tinhTrang": "chua_kiem",
-   "ghiChu": "Thử áp lực cấp nước trong nhà: áp làm việc + 5 daN/cm², ≤ 10 daN/cm², 10 phút, sụt ≤ 0,5 daN/cm² (số mục cần đối chiếu bản gốc)."
+   "tinhTrang": "hieu_luc",
+   "ghiChu": "Thử áp lực cấp nước trong nhà: áp làm việc + 5 daN/cm², ≤ 10 daN/cm², 10 phút, sụt ≤ 0,5 daN/cm² (số mục cần đối chiếu bản gốc).",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4519:1988",
+   "thayCho": [
+    "TCXD 70:1977"
+   ]
   },
   {
    "so": "TCVN 4513:1988",
@@ -552,7 +557,9 @@
    "he": [
     "CTN"
    ],
-   "tinhTrang": "chua_kiem"
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4513:1988"
   },
   {
    "so": "TCVN 4474:1987",
@@ -571,7 +578,9 @@
     "CTN",
     "Hạ tầng"
    ],
-   "tinhTrang": "chua_kiem"
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+13606:2023"
   },
   {
    "so": "TCVN 5576:1991",
@@ -589,7 +598,12 @@
    "he": [
     "Điện"
    ],
-   "tinhTrang": "chua_kiem"
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+9385:2012",
+   "thayCho": [
+    "TCXDVN 46:2007"
+   ]
   },
   {
    "so": "TCVN 9888-1:2013",
@@ -603,13 +617,17 @@
   {
    "so": "TCVN 9207:2012",
    "loai": "TCVN",
-   "ten": "",
+   "ten": "Đặt đường dẫn điện trong nhà ở và công trình công cộng – Tiêu chuẩn thiết kế",
    "he": [
     "Điện",
     "ĐNH"
    ],
-   "tinhTrang": "chua_kiem",
-   "ghiChu": "Được viện dẫn trong ITP DIEN, DNH, CH."
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+9207:2012",
+   "thayCho": [
+    "TCXD 25:1991"
+   ]
   },
   {
    "so": "TCVN 9358:2012",
@@ -624,13 +642,13 @@
   {
    "so": "TCVN 10251:2013",
    "loai": "TCVN",
-   "ten": "",
+   "ten": "Thiết kế, lắp đặt hệ thống cáp thông tin trong tòa nhà – Yêu cầu kỹ thuật",
    "he": [
-    "ĐNH",
-    "Hạ tầng"
+    "ĐNH"
    ],
-   "tinhTrang": "chua_kiem",
-   "ghiChu": "Được viện dẫn trong ITP DNH, CH."
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+10251:2013"
   },
   {
    "so": "TCVN 13608:2023",
@@ -640,16 +658,501 @@
     "Điện",
     "Hạ tầng"
    ],
-   "tinhTrang": "chua_kiem"
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+13608:2023"
   },
   {
    "so": "TCVN 7114-1:2008",
    "loai": "TCVN",
-   "ten": "Ecgônômi – Chiếu sáng nơi làm việc – Phần 1: Trong nhà (ISO 8995-1:2002)",
+   "ten": "Ecgônômi – Chiếu sáng nơi làm việc – Phần 1: Trong nhà",
    "he": [
     "Điện"
    ],
-   "tinhTrang": "chua_kiem"
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7114-1:2008",
+   "thayCho": [
+    "TCVN 7114:2002"
+   ]
+  },
+  {
+   "so": "TCVN 4756:1989",
+   "loai": "TCVN",
+   "ten": "Quy phạm nối đất và nối không các thiết bị điện",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "het_hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4756:1989",
+   "ghiChu": "Cổng TCVN ghi \"Hết hiệu lực (Withdraw)\", không nêu văn bản thay thế."
+  },
+  {
+   "so": "TCVN 12792:2020",
+   "loai": "TCVN",
+   "ten": "Vật liệu nền, móng mặt đường – Phương pháp xác định tỷ số CBR trong phòng thí nghiệm",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+12792:2020"
+  },
+  {
+   "so": "TCVN 4447:2012",
+   "loai": "TCVN",
+   "ten": "Công tác đất – Thi công và nghiệm thu",
+   "he": [
+    "Hạ tầng",
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4447:2012",
+   "thayCho": [
+    "TCVN 4447:1987"
+   ]
+  },
+  {
+   "so": "TCVN 10688:2015",
+   "loai": "TCVN",
+   "ten": "Quản lý cáp – Hệ thống máng cáp và hệ thống thang cáp",
+   "he": [
+    "Điện",
+    "ĐNH"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+10688:2015"
+  },
+  {
+   "so": "TCVN 13316-14:2024",
+   "loai": "TCVN",
+   "ten": "Phòng cháy chữa cháy – Xe ô tô chữa cháy – Phần 14: Xe cứu nạn, cứu hộ",
+   "he": [
+    "PCCC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+13316-14:2024"
+  },
+  {
+   "so": "TCVN 13580:2023",
+   "loai": "TCVN",
+   "ten": "Thông gió và điều hòa không khí – Yêu cầu chế tạo đường ống",
+   "he": [
+    "HVAC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+13580:2023"
+  },
+  {
+   "so": "TCVN 13581:2023",
+   "loai": "TCVN",
+   "ten": "Thông gió và điều hòa không khí – Yêu cầu lắp đặt đường ống và nghiệm thu hệ thống",
+   "he": [
+    "HVAC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+13581:2023"
+  },
+  {
+   "so": "TCVN 13592:2022",
+   "loai": "TCVN",
+   "ten": "Đường đô thị – Yêu cầu thiết kế",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+13592:2022"
+  },
+  {
+   "so": "TCVN 2096:1993",
+   "loai": "TCVN",
+   "ten": "Sơn – Phương pháp xác định thời gian khô và độ khô",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "het_hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+2096:1993",
+   "thayBoi": [
+    "TCVN 2096-1:2015",
+    "TCVN 2096-3:2015"
+   ]
+  },
+  {
+   "so": "TCVN 7114:2002",
+   "loai": "TCVN",
+   "ten": "Ecgônômi – Chiếu sáng nơi làm việc trong nhà",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7114:2002",
+   "thayBoi": [
+    "TCVN 7114-1:2008"
+   ]
+  },
+  {
+   "so": "TCVN 8419:2022",
+   "loai": "TCVN",
+   "ten": "Công trình bảo vệ đê, bờ sông – Yêu cầu thiết kế",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8419:2022",
+   "thayCho": [
+    "TCVN 8419:2010"
+   ]
+  },
+  {
+   "so": "TCVN 9436:2012",
+   "loai": "TCVN",
+   "ten": "Nền đường ô tô – Thi công và nghiệm thu",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+9436:2012"
+  },
+  {
+   "so": "TCVN 7568-7:2015",
+   "loai": "TCVN",
+   "ten": "Hệ thống báo cháy – Phần 7: Đầu báo cháy khói kiểu điểm sử dụng ánh sáng, ánh sáng tán xạ hoặc ion hóa",
+   "he": [
+    "PCCC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7568-7:2015"
+  },
+  {
+   "so": "TCVN 8859:2023",
+   "loai": "TCVN",
+   "ten": "Lớp móng cấp phối đá dăm trong kết cấu áo đường – Thi công và nghiệm thu",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8859:2023",
+   "thayCho": [
+    "TCVN 8859:2011"
+   ]
+  },
+  {
+   "so": "TCVN 8859:2011",
+   "loai": "TCVN",
+   "ten": "Lớp móng cấp phối đá dăm trong kết cấu áo đường ô tô",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8859:2011",
+   "thayBoi": [
+    "TCVN 8859:2023"
+   ]
+  },
+  {
+   "so": "TCVN 7887:2018",
+   "loai": "TCVN",
+   "ten": "Màng phản quang dùng cho biển báo hiệu đường bộ",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7887:2018",
+   "thayCho": [
+    "TCVN 7887:2008"
+   ]
+  },
+  {
+   "so": "TCVN 7887:2008",
+   "loai": "TCVN",
+   "ten": "Màng phản quang dùng cho biển báo hiệu đường bộ",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7887:2008",
+   "thayBoi": [
+    "TCVN 7887:2018"
+   ]
+  },
+  {
+   "so": "TCVN 4198:2014",
+   "loai": "TCVN",
+   "ten": "Đất xây dựng – Các phương pháp xác định thành phần hạt trong phòng thí nghiệm",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4198:2014",
+   "thayCho": [
+    "TCVN 4198:1995"
+   ]
+  },
+  {
+   "so": "TCVN 4449:1987",
+   "loai": "TCVN",
+   "ten": "Quy hoạch xây dựng đô thị – Tiêu chuẩn thiết kế",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4449:1987"
+  },
+  {
+   "so": "TCVN 8809:2011",
+   "loai": "TCVN",
+   "ten": "Mặt đường đá dăm thấm nhập nhựa nóng – Thi công và nghiệm thu",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8809:2011"
+  },
+  {
+   "so": "TCVN 8819:2011",
+   "loai": "TCVN",
+   "ten": "Mặt đường bê tông nhựa nóng – Yêu cầu thi công và nghiệm thu",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "het_hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8819:2011",
+   "thayBoi": [
+    "TCVN 13567-1:2022",
+    "TCVN 13567-2:2022",
+    "TCVN 13567-3:2022"
+   ]
+  },
+  {
+   "so": "TCVN 8820:2011",
+   "loai": "TCVN",
+   "ten": "Hỗn hợp bê tông nhựa nóng – Thiết kế theo phương pháp Marshall",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "het_hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8820:2011",
+   "thayBoi": [
+    "TCVN 8820:2026"
+   ]
+  },
+  {
+   "so": "TCVN 8817-1:2011",
+   "loai": "TCVN",
+   "ten": "Nhũ tương nhựa đường axit – Phần 1: Yêu cầu kỹ thuật",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8817-1:2011"
+  },
+  {
+   "so": "TCVN 8818-1:2011",
+   "loai": "TCVN",
+   "ten": "Nhựa đường lỏng – Phần 1: Yêu cầu kỹ thuật",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "het_hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8818-1:2011",
+   "thayBoi": [
+    "TCVN 8818-1:2025"
+   ]
+  },
+  {
+   "so": "TCVN 8863:2011",
+   "loai": "TCVN",
+   "ten": "Mặt đường láng nhựa nóng – Thi công và nghiệm thu",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "het_hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8863:2011",
+   "thayBoi": [
+    "TCVN 8863:2025"
+   ]
+  },
+  {
+   "so": "TCVN 8864:2011",
+   "loai": "TCVN",
+   "ten": "Mặt đường ô tô – Xác định độ bằng phẳng bằng thước dài 3,0 mét",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8864:2011"
+  },
+  {
+   "so": "TCVN 8871-1:2011",
+   "loai": "TCVN",
+   "ten": "Vải địa kỹ thuật – Phương pháp thử – Phần 1: Xác định lực kéo giật và độ giãn dài kéo giật",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8871-1:2011"
+  },
+  {
+   "so": "TCVN 8871-2:2011",
+   "loai": "TCVN",
+   "ten": "Vải địa kỹ thuật – Phương pháp thử – Phần 2: Xác định lực xé rách hình thang",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8871-2:2011"
+  },
+  {
+   "so": "TCVN 8871-3:2011",
+   "loai": "TCVN",
+   "ten": "Vải địa kỹ thuật – Phương pháp thử – Phần 3: Xác định lực xuyên thủng CBR",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8871-3:2011"
+  },
+  {
+   "so": "TCVN 8871-6:2011",
+   "loai": "TCVN",
+   "ten": "Vải địa kỹ thuật – Phương pháp thử – Phần 6: Xác định kích thước lỗ biểu kiến bằng phép thử sàng khô",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+8871-6:2011"
+  },
+  {
+   "so": "TCVN 7493:2005",
+   "loai": "TCVN",
+   "ten": "Bitum – Yêu cầu kỹ thuật",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7493:2005"
+  },
+  {
+   "so": "TCVN 7494:2005",
+   "loai": "TCVN",
+   "ten": "Bitum – Phương pháp lấy mẫu",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7494:2005"
+  },
+  {
+   "so": "TCVN 7495:2005",
+   "loai": "TCVN",
+   "ten": "Bitum – Phương pháp xác định độ kim lún",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7495:2005"
+  },
+  {
+   "so": "TCVN 7500:2005",
+   "loai": "TCVN",
+   "ten": "Bitum – Phương pháp xác định độ hoà tan trong tricloetylen",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "het_hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7500:2005",
+   "thayBoi": [
+    "TCVN 7500:2023"
+   ]
+  },
+  {
+   "so": "TCVN 7501:2005",
+   "loai": "TCVN",
+   "ten": "Bitum – Phương pháp xác định khối lượng riêng (phương pháp Pycnometer)",
+   "he": [
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+7501:2005"
+  },
+  {
+   "so": "TCXDVN 46:2007",
+   "loai": "TCXDVN",
+   "ten": "Chống sét cho công trình xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "thayBoi": [
+    "TCVN 9385:2012"
+   ],
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+9385:2012",
+   "ghiChu": "Theo mục \"thay thế cho\" của TCVN 9385:2012 trên cổng TCVN."
+  },
+  {
+   "so": "TCXD 25:1991",
+   "loai": "TCXD",
+   "ten": "Đặt đường dẫn điện trong nhà ở và công trình công cộng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "thayBoi": [
+    "TCVN 9207:2012"
+   ],
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+9207:2012",
+   "ghiChu": "Theo mục \"thay thế cho\" của TCVN 9207:2012 trên cổng TCVN."
+  },
+  {
+   "so": "TCXD 70:1977",
+   "loai": "TCXD",
+   "ten": "",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "thayBoi": [
+    "TCVN 4519:1988"
+   ],
+   "kiem": "21/12/2026",
+   "nguon": "https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+4519:1988",
+   "ghiChu": "Theo mục \"thay thế cho\" của TCVN 4519:1988 trên cổng TCVN."
   }
  ]
 }
