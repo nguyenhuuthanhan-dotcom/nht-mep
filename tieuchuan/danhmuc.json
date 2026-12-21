@@ -1,0 +1,655 @@
+{
+ "ver": 1,
+ "ngay": "21/12/2026",
+ "ghiChu": "Bản đầu. Mục \"Chưa kiểm tra\" là văn bản đã gặp trong hồ sơ X30, chưa đối chiếu tình trạng với nguồn chính thức.",
+ "items": [
+  {
+   "so": "Luật Xây dựng 135/2025/QH15",
+   "loai": "Luật",
+   "ten": "Luật Xây dựng (ngày 10/12/2025)",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayCho": [
+    "Luật Xây dựng 50/2014/QH13"
+   ]
+  },
+  {
+   "so": "Luật Xây dựng 50/2014/QH13",
+   "loai": "Luật",
+   "ten": "Luật Xây dựng 2014",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayBoi": [
+    "Luật Xây dựng 135/2025/QH15"
+   ]
+  },
+  {
+   "so": "Nghị định 207/2026/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Quản lý chất lượng, thi công xây dựng và bảo trì công trình (ngày 15/6/2026)",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayCho": [
+    "Nghị định 06/2021/NĐ-CP"
+   ],
+   "ghiChu": "Dự án khởi công trước 01/7/2026: xét điều khoản chuyển tiếp."
+  },
+  {
+   "so": "Nghị định 06/2021/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Quản lý chất lượng, thi công xây dựng và bảo trì công trình",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayBoi": [
+    "Nghị định 207/2026/NĐ-CP"
+   ]
+  },
+  {
+   "so": "Nghị định 217/2026/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Quản lý hoạt động xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayCho": [
+    "Nghị định 175/2024/NĐ-CP"
+   ]
+  },
+  {
+   "so": "Nghị định 175/2024/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Quản lý hoạt động xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayBoi": [
+    "Nghị định 217/2026/NĐ-CP"
+   ]
+  },
+  {
+   "so": "Nghị định 206/2026/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Quản lý chi phí đầu tư xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayCho": [
+    "Nghị định 10/2021/NĐ-CP"
+   ]
+  },
+  {
+   "so": "Nghị định 10/2021/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Quản lý chi phí đầu tư xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayBoi": [
+    "Nghị định 206/2026/NĐ-CP"
+   ]
+  },
+  {
+   "so": "Nghị định 210/2026/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Hợp đồng xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayCho": [
+    "Nghị định 37/2015/NĐ-CP"
+   ]
+  },
+  {
+   "so": "Nghị định 37/2015/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Hợp đồng xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayBoi": [
+    "Nghị định 210/2026/NĐ-CP"
+   ]
+  },
+  {
+   "so": "Nghị định 209/2026/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Vật liệu xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "Thông tư 32/2026/TT-BXD",
+   "loai": "Thông tư",
+   "ten": "Quy định chi tiết quản lý chất lượng (ngày 22/6/2026)",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "ghiChu": "Bãi bỏ nhiều quy định của TT 10/2021/TT-BXD."
+  },
+  {
+   "so": "Thông tư 34/2026/TT-BXD",
+   "loai": "Thông tư",
+   "ten": "Phân cấp công trình xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayCho": [
+    "Thông tư 06/2021/TT-BXD"
+   ]
+  },
+  {
+   "so": "Thông tư 06/2021/TT-BXD",
+   "loai": "Thông tư",
+   "ten": "Phân cấp công trình xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "thayBoi": [
+    "Thông tư 34/2026/TT-BXD"
+   ]
+  },
+  {
+   "so": "Thông tư 41/2026/TT-BXD",
+   "loai": "Thông tư",
+   "ten": "Quản lý chất lượng vật liệu xây dựng",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "Thông tư 42/2026",
+   "loai": "Thông tư",
+   "ten": "Kiểm định an toàn lao động",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 55/2024/QH15",
+   "loai": "Luật",
+   "ten": "Luật PCCC và CNCH (sửa đổi bởi Luật 118/2025)",
+   "he": [
+    "PCCC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "Nghị định 105/2025/NĐ-CP",
+   "loai": "Nghị định",
+   "ten": "Quy định chi tiết Luật PCCC và CNCH",
+   "he": [
+    "PCCC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "Thông tư 36/2025/TT-BCA",
+   "loai": "Thông tư",
+   "ten": "Hướng dẫn PCCC và CNCH",
+   "he": [
+    "PCCC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 06:2022/BXD",
+   "loai": "QCVN",
+   "ten": "An toàn cháy cho nhà và công trình (kèm Sửa đổi 1:2023, VBHN 92/2026)",
+   "he": [
+    "PCCC",
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "ghiChu": "Không tồn tại QCVN 06:2025."
+  },
+  {
+   "so": "QCVN 10:2025/BCA",
+   "loai": "QCVN",
+   "ten": "Quy chuẩn kỹ thuật quốc gia về phương tiện PCCC",
+   "he": [
+    "PCCC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "hieuLucTu": "30/12/2025"
+  },
+  {
+   "so": "QCVN 03:2023/BCA",
+   "loai": "QCVN",
+   "ten": "Quy chuẩn kỹ thuật quốc gia về phương tiện PCCC",
+   "he": [
+    "PCCC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "Luật Điện lực 2024",
+   "loai": "Luật",
+   "ten": "Luật Điện lực 2024 (sửa đổi bởi Luật 116/2025)",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 12:2014/BXD",
+   "loai": "QCVN",
+   "ten": "Hệ thống điện của nhà ở và nhà công cộng",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN QTĐ",
+   "loai": "QCVN",
+   "ten": "Quy chuẩn kỹ thuật điện (VBHN 15/VBHN-BCT 2026)",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 09:2017/BXD",
+   "loai": "QCVN",
+   "ten": "Các công trình xây dựng sử dụng năng lượng hiệu quả",
+   "he": [
+    "Chung",
+    "Điện",
+    "HVAC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "hieuLucDen": "31/01/2027",
+   "thayBoi": [
+    "QCVN 04-3:2026/BXD"
+   ]
+  },
+  {
+   "so": "QCVN 04-3:2026/BXD",
+   "loai": "QCVN",
+   "ten": "Sử dụng năng lượng hiệu quả (thay QCVN 09:2017/BXD)",
+   "he": [
+    "Chung",
+    "Điện",
+    "HVAC"
+   ],
+   "tinhTrang": "sap_hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)",
+   "hieuLucTu": "01/02/2027",
+   "thayCho": [
+    "QCVN 09:2017/BXD"
+   ]
+  },
+  {
+   "so": "QCVN 04:2021/BXD",
+   "loai": "QCVN",
+   "ten": "Nhà chung cư (kèm Sửa đổi 01:2026 – TT 31/2026, hiệu lực 15/12/2026)",
+   "he": [
+    "Chung"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 07-1:2023/BXD",
+   "loai": "QCVN",
+   "ten": "Hệ thống công trình hạ tầng kỹ thuật – Cấp nước",
+   "he": [
+    "Hạ tầng",
+    "CTN"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 07-2:2023/BXD",
+   "loai": "QCVN",
+   "ten": "Hệ thống công trình hạ tầng kỹ thuật – Thoát nước",
+   "he": [
+    "Hạ tầng",
+    "CTN"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 07-5:2023/BXD",
+   "loai": "QCVN",
+   "ten": "Hệ thống công trình hạ tầng kỹ thuật – Cấp điện",
+   "he": [
+    "Hạ tầng",
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 07-7:2023/BXD",
+   "loai": "QCVN",
+   "ten": "Hệ thống công trình hạ tầng kỹ thuật – Chiếu sáng",
+   "he": [
+    "Hạ tầng",
+    "Điện"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "QCVN 07-8:2023/BXD",
+   "loai": "QCVN",
+   "ten": "Hệ thống công trình hạ tầng kỹ thuật – Viễn thông",
+   "he": [
+    "Hạ tầng",
+    "ĐNH"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "01/11/2026",
+   "nguon": "Danh mục căn cứ pháp lý MEP 01/11/2026 (skill can-cu-phap-ly-mep)"
+  },
+  {
+   "so": "TCVN 5687:2024",
+   "loai": "TCVN",
+   "ten": "Thông gió và điều hòa không khí – Yêu cầu thiết kế",
+   "he": [
+    "HVAC"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://caselaw.vn/van-ban-phap-luat/462580-tieu-chuan-quoc-gia-tcvn-5687-2024-ve-thong-gio-dieu-hoa-khong-khi-yeu-cau-thiet-ke-nam-2024",
+   "thayCho": [
+    "TCVN 5687:2010"
+   ]
+  },
+  {
+   "so": "TCVN 5687:2010",
+   "loai": "TCVN",
+   "ten": "Thông gió – Điều hòa không khí – Tiêu chuẩn thiết kế",
+   "he": [
+    "HVAC"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://caselaw.vn/van-ban-phap-luat/462580-tieu-chuan-quoc-gia-tcvn-5687-2024-ve-thong-gio-dieu-hoa-khong-khi-yeu-cau-thiet-ke-nam-2024",
+   "thayBoi": [
+    "TCVN 5687:2024"
+   ]
+  },
+  {
+   "so": "TCVN 7957:2023",
+   "loai": "TCVN",
+   "ten": "Thoát nước – Mạng lưới và công trình bên ngoài – Yêu cầu thiết kế",
+   "he": [
+    "CTN",
+    "Hạ tầng"
+   ],
+   "tinhTrang": "hieu_luc",
+   "kiem": "21/12/2026",
+   "nguon": "https://caselaw.vn/van-ban-phap-luat/462265-tieu-chuan-quoc-gia-tcvn-7957-2023-ve-thoat-nuoc-mang-luoi-va-cong-trinh-ben-ngoai-yeu-cau-thiet-ke-nam-2023",
+   "thayCho": [
+    "TCVN 7957:2008"
+   ]
+  },
+  {
+   "so": "TCVN 7957:2008",
+   "loai": "TCVN",
+   "ten": "Thoát nước – Mạng lưới và công trình bên ngoài – Tiêu chuẩn thiết kế",
+   "he": [
+    "CTN",
+    "Hạ tầng"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://caselaw.vn/van-ban-phap-luat/462265-tieu-chuan-quoc-gia-tcvn-7957-2023-ve-thoat-nuoc-mang-luoi-va-cong-trinh-ben-ngoai-yeu-cau-thiet-ke-nam-2023",
+   "thayBoi": [
+    "TCVN 7957:2023"
+   ]
+  },
+  {
+   "so": "IEC 60044-1",
+   "loai": "IEC",
+   "ten": "Instrument transformers – Part 1: Current transformers",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://webstore.iec.ch/en/publication/12389",
+   "thayBoi": [
+    "IEC 61869-2"
+   ],
+   "ghiChu": "IEC webstore ghi \"Replaced\"."
+  },
+  {
+   "so": "IEC 62271-200:2003",
+   "loai": "IEC",
+   "ten": "High-voltage switchgear – AC metal-enclosed switchgear and controlgear",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://webstore.iec.ch/publication/20406",
+   "ghiChu": "IEC webstore ghi \"Withdrawn\" – dùng ấn bản hiện hành của IEC 62271-200."
+  },
+  {
+   "so": "IEC 62271-1:2007",
+   "loai": "IEC",
+   "ten": "High-voltage switchgear – Common specifications",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://webstore.iec.ch/publication/6684",
+   "ghiChu": "IEC webstore ghi \"Withdrawn\" – dùng ấn bản hiện hành của IEC 62271-1."
+  },
+  {
+   "so": "EN 779:2012",
+   "loai": "EN",
+   "ten": "Particulate air filters for general ventilation",
+   "he": [
+    "HVAC"
+   ],
+   "tinhTrang": "thay_the",
+   "kiem": "21/12/2026",
+   "nguon": "https://www.freudenberg-filter.com/en/markets/industrial/standards-and-certifications/classification-of-air-filters/iso-16890/",
+   "thayBoi": [
+    "ISO 16890"
+   ]
+  },
+  {
+   "so": "TCVN 4519:1988",
+   "loai": "TCVN",
+   "ten": "Hệ thống cấp thoát nước bên trong nhà và công trình – Quy phạm thi công và nghiệm thu",
+   "he": [
+    "CTN"
+   ],
+   "tinhTrang": "chua_kiem",
+   "ghiChu": "Thử áp lực cấp nước trong nhà: áp làm việc + 5 daN/cm², ≤ 10 daN/cm², 10 phút, sụt ≤ 0,5 daN/cm² (số mục cần đối chiếu bản gốc)."
+  },
+  {
+   "so": "TCVN 4513:1988",
+   "loai": "TCVN",
+   "ten": "Cấp nước bên trong – Tiêu chuẩn thiết kế",
+   "he": [
+    "CTN"
+   ],
+   "tinhTrang": "chua_kiem"
+  },
+  {
+   "so": "TCVN 4474:1987",
+   "loai": "TCVN",
+   "ten": "Thoát nước bên trong – Tiêu chuẩn thiết kế",
+   "he": [
+    "CTN"
+   ],
+   "tinhTrang": "chua_kiem"
+  },
+  {
+   "so": "TCVN 13606:2023",
+   "loai": "TCVN",
+   "ten": "Cấp nước – Mạng lưới đường ống và công trình – Yêu cầu thiết kế",
+   "he": [
+    "CTN",
+    "Hạ tầng"
+   ],
+   "tinhTrang": "chua_kiem"
+  },
+  {
+   "so": "TCVN 5576:1991",
+   "loai": "TCVN",
+   "ten": "Hệ thống cấp thoát nước – Quy phạm quản lý kỹ thuật",
+   "he": [
+    "CTN"
+   ],
+   "tinhTrang": "chua_kiem"
+  },
+  {
+   "so": "TCVN 9385:2012",
+   "loai": "TCVN",
+   "ten": "Chống sét cho công trình xây dựng – Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "chua_kiem"
+  },
+  {
+   "so": "TCVN 9888-1:2013",
+   "loai": "TCVN",
+   "ten": "Bảo vệ chống sét – Phần 1: Nguyên tắc chung (IEC 62305-1:2010)",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "chua_kiem"
+  },
+  {
+   "so": "TCVN 9207:2012",
+   "loai": "TCVN",
+   "ten": "",
+   "he": [
+    "Điện",
+    "ĐNH"
+   ],
+   "tinhTrang": "chua_kiem",
+   "ghiChu": "Được viện dẫn trong ITP DIEN, DNH, CH."
+  },
+  {
+   "so": "TCVN 9358:2012",
+   "loai": "TCVN",
+   "ten": "",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "chua_kiem",
+   "ghiChu": "Được viện dẫn trong ITP DIEN, CH."
+  },
+  {
+   "so": "TCVN 10251:2013",
+   "loai": "TCVN",
+   "ten": "",
+   "he": [
+    "ĐNH",
+    "Hạ tầng"
+   ],
+   "tinhTrang": "chua_kiem",
+   "ghiChu": "Được viện dẫn trong ITP DNH, CH."
+  },
+  {
+   "so": "TCVN 13608:2023",
+   "loai": "TCVN",
+   "ten": "Chiếu sáng nhân tạo bên ngoài các công trình công cộng và hạ tầng kỹ thuật – Yêu cầu thiết kế",
+   "he": [
+    "Điện",
+    "Hạ tầng"
+   ],
+   "tinhTrang": "chua_kiem"
+  },
+  {
+   "so": "TCVN 7114-1:2008",
+   "loai": "TCVN",
+   "ten": "Ecgônômi – Chiếu sáng nơi làm việc – Phần 1: Trong nhà (ISO 8995-1:2002)",
+   "he": [
+    "Điện"
+   ],
+   "tinhTrang": "chua_kiem"
+  }
+ ]
+}
